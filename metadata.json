@@ -1,0 +1,6 @@
+{
+  "name": "Lieferservice",
+  "description": "Moderne Lieferdienst-App für Essensbestellungen, Menü-Auswahl, Warenkorb, Checkout und Live-Bestellverfolgung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
